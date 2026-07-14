@@ -1,7 +1,6 @@
 blank_issues_enabled: false
 
 contact_links:
-  - name: ODTS Bootstrap Documentation
-    url: https://github.com/...
-    about: Read the ODTS bootstrap and workflow documentation.
-    
+  - name: ODTS Specification
+    url: https://github.com/Nijida-Studio/ODTS-Specification
+    about: Read the ODTS workflow and issue model before creating an issue.
